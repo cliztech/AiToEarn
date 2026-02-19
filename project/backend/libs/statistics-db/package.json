@@ -10,7 +10,7 @@
     "@nestjs/mongoose": "^11.0.3",
     "@yikart/common": "workspace:*",
     "dayjs": "^1.11.14",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "mongodb": "~6.20.0",
     "mongoose": "^8.18.0",
     "tslib": "^2.3.0",
